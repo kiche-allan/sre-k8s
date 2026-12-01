@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  APP_COLOR: "brown"
+  APP_MODE: "dev"
+  index.html: |
+    <h1>Updated ConfigMap</h1>
